@@ -27,7 +27,7 @@ jobs:
             "appName": "PohnchaDo Admin",
             "webDir": "www",
             "server": {
-              "url": "https://pohnchado.com/admin.html",
+              "url": "https://pohnchado.com/admin",
               "allowNavigation": ["pohnchado.com", "*.pohnchado.com", "noisy-sun-b26f.shoaibforyou20.workers.dev", "*.workers.dev", "*.firebaseapp.com", "*.googleapis.com"]
             },
             "plugins": { "PushNotifications": { "presentationOptions": ["badge", "sound", "alert"] } }
