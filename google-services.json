@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "708878109017",
+    "project_id": "pohnchado-984ff",
+    "storage_bucket": "pohnchado-984ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708878109017:android:ea42f3b953bc9972c5e448",
+        "android_client_info": {
+          "package_name": "Com.pohnchado.Rider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB8zOmfL7tmtrWdDb8Edc0R8WR0ECd-zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708878109017:android:49302ee373987aedc5e448",
+        "android_client_info": {
+          "package_name": "com.pohnchado.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB8zOmfL7tmtrWdDb8Edc0R8WR0ECd-zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
