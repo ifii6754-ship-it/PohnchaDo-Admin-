@@ -35,7 +35,7 @@ jobs:
           JSON
       - run: npm install
       - run: npx cap add android
-            - name: App icon
+      - name: App icon
         run: |
           pip install pillow
           python3 - <<'PY'
