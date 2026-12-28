@@ -35,6 +35,22 @@ jobs:
           JSON
       - run: npm install
       - run: npx cap add android
+            - name: App icon
+        run: |
+          pip install pillow
+          python3 - <<'PY'
+          from PIL import Image
+          import os, shutil, glob
+          res = "android/app/src/main/res"
+          shutil.rmtree(res + "/mipmap-anydpi-v26", ignore_errors=True)
+          for f in glob.glob(res + "/mipmap-*/ic_launcher*"): os.remove(f)
+          im = Image.open("image.png").convert("RGBA")
+          for d, s in {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}.items():
+              p = res + "/mipmap-" + d
+              os.makedirs(p, exist_ok=True)
+              for n in ("ic_launcher", "ic_launcher_round"):
+                  im.resize((s, s), Image.LANCZOS).save(p + "/" + n + ".png")
+          PY
       - name: Firebase + manifest
         run: |
           cp google-services.json android/app/google-services.json
